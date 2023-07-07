@@ -93,7 +93,7 @@ It will look like this in trigger_once:
 
 For more info about how inheritance works click [HERE](https://github.com/CodeCaster28/SCManorDocs/wiki/Keyvalues-Inheritance).
 
-### Other info
+### Additional info
 * BaseClasses do not need to have "Description" set. It's not used anywhere.
 * Spawnflags do not need to have "keyDescription" set. It's also not used anywhere.
 * Notes and issues sections are optional.
