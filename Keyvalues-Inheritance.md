@@ -77,3 +77,50 @@ For env_blood the exact process in which files are traversed is following:
 * duplicated entry targetname (env_blood and Targetname), replacing targetname description from Targetname with targetname description in env_blood.
 
 This process may be complicated at first, and it's not required to learn how it's work exactly, but it's good to know how keyvalues are overriden in case there is some problem with wrong description beign displayed on entity webpage.
+
+## Overriding Flags
+You can override flags descriptions. For example: if you want to alter the description of [trigger_multiple](http://localhost/svenmanor.com/entity-guide/trigger_multiple) flag #32, you can do it by adding these lines to trigger_multiple.json:
+
+```
+    {
+      "keyName": "spawnflags",
+      "keyDescription": "SpawnflagsEmpty",
+      "keyChoices": [
+        {
+          "choiceValue": "32",
+          "choiceDescription": "Custom description."
+        }
+      ]
+    }
+```
+
+This will replace:
+
+```32 : Fire On Exit : If set, trigger_multiple will trigger as soon as something that entered it left it, instead of the instant something enters it.```
+
+with:
+
+```32 : Fire On Exit : Custom description.```
+
+Adding new flags will also add up to flags from parent class. Good example of this is [monster_bigmomma](http://localhost/svenmanor.com/entity-guide/monster_bigmomma):
+
+```
+    {
+      "keyName": "spawnflags",
+      "keyDescription": "SpawnflagsEmpty",
+      "keyChoices": [
+        {
+          "choiceValue": "1024",
+          "choiceDescription": "Do not split babycrabs."
+        }
+      ]
+    }
+```
+
+Flag #1024 will be added to others flags from Monster and Appearflags base classes.
+
+## Additional info
+* KeyChoices overriding is only supported on spawnflags.
+* Adding flags that are not in FGD is unsupported (not overriding, but adding completely new ones that aren't in entity class nor base classes in FGD.
+* Notes and issues can't be overridden nor inherited.
+
