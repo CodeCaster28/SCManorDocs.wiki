@@ -76,4 +76,4 @@ For env_blood the exact process in which files are traversed is following:
 * env_blood has no more base classes -> Get it's keyvalues from FGD and write descriptions from Entities/env_blood.json
 * duplicated entry targetname (env_blood and Targetname), replacing targetname description from Targetname with targetname description in env_blood.
 
-This process may be complicated at first, and it may not be need to learning how it's work exactly, but it's good to know how keyvalues are overriden in case there is some problem with wrong description beign displayed on entity webpage.
+This process may be complicated at first, and it's not required to learn how it's work exactly, but it's good to know how keyvalues are overriden in case there is some problem with wrong description beign displayed on entity webpage.
