@@ -60,7 +60,7 @@ Similary, "target" keyvalues should follow single standard. You should describe 
 Or of target is used for something else that triggering:
 
 ```
-"Name of an op4mortar entity to control. If bad value specified, the game crashes.",
+"Name of an op4mortar entity to control. If bad value specified, the game crashes."
 ```
 
 ## Non functionals
