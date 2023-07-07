@@ -97,6 +97,7 @@ For more info about how inheritance works click [HERE](https://github.com/CodeCa
 * BaseClasses do not need to have "Description" set. It's not used anywhere.
 * Spawnflags do not need to have "keyDescription" set. It's also not used anywhere.
 * Notes and issues sections are optional.
+* {{ entname }} will work also 
 * Some choices can have "media" key with path to audio file. Adding these requires to upload audio file separately.
-* Always keep same amount of keyvalues, chocies and flags as in FGD
+* Always keep the same amount of keyvalues, chocies and flags as in FGD
 
