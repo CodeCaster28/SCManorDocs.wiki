@@ -1,3 +1,4 @@
+## General rules
 Please follow these guidlines when editing entity guide documentation:
 * Start entries with capital letters and insert periods at the end of a sentences.
 * Try to refer to other keyvalues and flags with double quotes (with escape char), and for choices with single quotes, e.g.
@@ -50,3 +51,21 @@ trigger_condition
 ```
 
 ## Target
+Similary, "target" keyvalues should follow single standard. You should describe conditions of triggering target:
+
+```
+"Entity to trigger when text is displayed. Trigger use-type is 'Toggle'."
+```
+
+Or of target is used for something else that triggering:
+
+```
+"Name of an op4mortar entity to control. If bad value specified, the game crashes.",
+```
+
+## Non functionals
+Sometimes keyvalues are not doing anything in the game. They are usually a lefovers from Half-life or Quake. You can describe obsoletes in similar way that other entities:
+
+```
+"Non-functional in {{ entname }}."
+```
